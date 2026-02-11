@@ -1,0 +1,17 @@
+{
+  "fruits": ["apple", "banana", "cherry"],
+  "numbers": [1, 2, 3, 4],
+  "users": [
+    { "id": 1, "name": "Muadh" },
+    { "id": 2, "name": "Hamza" }
+  ],
+  "nest": {
+    "fruits": ["apple", "banana", "cherry"],
+    "numbers": [1, 2, 3, 4],
+    "users": [
+      { "id": 1, "name": "Younes" },
+      { "id": 2, "name": "Muadh" }
+    ]
+  },
+  "number": 3
+}
